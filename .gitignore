@@ -27,6 +27,8 @@ salary_data.json
 # Backups written by `tools/job_key.py --audit --migrate` hold the same history.
 **/job_scraper/seen_jobs.json.bak-*
 **/job_scraper/notion_sync.json
+# JobsDB bookmarklet exports contain the owner's own browsing/search data.
+**/job_scraper/exports/jobsdb/*.json
 **/job_scraper/*.md
 *_BehavioralReport.pdf
 linkedin_Profile.pdf

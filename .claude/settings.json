@@ -24,7 +24,8 @@
       "Bash(python3 tools/html_report.py:*)",
       "Bash(python tools/story_stats.py:*)",
       "Bash(python3 tools/story_stats.py:*)",
-      "Bash(bun run .agents/skills/linkedin-search/cli/src/cli.ts:*)"
+      "Bash(bun run .agents/skills/linkedin-search/cli/src/cli.ts:*)",
+      "Bash(bun run .agents/skills/jobsdb-search/cli/src/cli.ts:*)"
     ],
     "ask": [
       "Edit(.claude/settings.json)",
