@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- hk-ats-cover: one-page, ATS-safe HTML/CSS cover letter (WeasyPrint).
+     Fill every [PLACEHOLDER] token. Same design language as hk-ats-cv: single
+     column, real text only, one accent color, decoration under 10% of the page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>[YOUR_NAME] — Cover Letter</title>
+<style>
+  :root { --accent: #1a5fb4; --ink: #1a1a1a; --muted: #555555; --rule: #d9d9d9; }
+  @page { size: A4; margin: 16mm 17mm 14mm 17mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, "PingFang SC", sans-serif;
+    font-size: 10pt; line-height: 1.45; color: var(--ink);
+  }
+  /* ---- sender block (matches the CV header) ---- */
+  .sender { border-bottom: 1.2pt solid var(--accent); padding-bottom: 3mm; margin-bottom: 6mm; }
+  .sender .name { font-size: 15pt; font-weight: 700; margin: 0 0 1mm 0; }
+  .sender .meta { font-size: 9pt; color: var(--muted); margin: 0; }
+  .sender .meta span + span::before { content: "  ·  "; color: var(--rule); }
+  /* ---- recipient + date ---- */
+  .date { color: var(--muted); margin-bottom: 6mm; }
+  .recipient p { margin: 0; }
+  .recipient .company { font-weight: 700; }
+  /* ---- body ---- */
+  .salutation { margin: 6mm 0 3mm 0; font-weight: 700; }
+  p.body { margin: 0 0 3mm 0; text-align: left; }
+  ul { margin: 0 0 3mm 0; padding-left: 5mm; }
+  li { margin-bottom: 1.2mm; }
+  li::marker { color: var(--accent); }
+  .closing { margin-top: 6mm; }
+  .closing .sign { margin-top: 10mm; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="sender">
+  <p class="name">[YOUR_NAME]</p>
+  <p class="meta"><span>[YOUR_EMAIL]</span><span>[YOUR_PHONE]</span><span>[CITY, REGION]</span><span>[LINKEDIN_URL]</span></p>
+</div>
+
+<p class="date">[DATE — e.g. 30 December 2026]</p>
+
+<div class="recipient">
+  <p class="company">[HIRING_MANAGER_OR_TEAM — e.g. Hiring Team / Dear Ms. Chan]</p>
+  <p>[COMPANY_NAME]</p>
+  <p>[COMPANY_ADDRESS_OR_HK]</p>
+</div>
+
+<p class="salutation">Re: [ROLE_TITLE] — [JOB_REFERENCE_IF_ANY]</p>
+
+<p class="body">[OPENING — 2–3 sentences: why this role/company, one concrete hook
+tied to the posting (product, tech stack, market), not a generic opener.]</p>
+
+<p class="body">[EVIDENCE — 3–4 sentences: your strongest matching achievement with a
+number, mapped to the posting's top requirements. Name the exact technologies.]</p>
+
+<!-- Optional: keep only if bullets genuinely earn their space (≤3, one line each).
+<ul>
+  <li>[MATCHING_POINT_1 — requirement from posting → proof from your track record]</li>
+  <li>[MATCHING_POINT_2]</li>
+</ul>
+-->
+
+<p class="body">[CLOSING — 2 sentences: fit with the team/company, availability and
+location (e.g. HK-based, no visa needed), call to action.]</p>
+
+<div class="closing">
+  <p>Sincerely,</p>
+  <p class="sign">[YOUR_NAME]</p>
+</div>
+
+</body>
+</html>

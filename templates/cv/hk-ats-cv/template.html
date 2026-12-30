@@ -1,0 +1,123 @@
+<!doctype html>
+<!-- hk-ats-cv: one-page, ATS-safe HTML/CSS CV skeleton (WeasyPrint).
+     Fill every [PLACEHOLDER] token; keep the structure, styling and section
+     order. Single column, real text only (no images, no icons-as-pictures),
+     one accent color (--accent), decoration under 10% of the page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>[YOUR_NAME] — CV</title>
+<style>
+  :root { --accent: #1a5fb4; --ink: #1a1a1a; --muted: #555555; --rule: #d9d9d9; }
+  @page { size: A4; margin: 13mm 15mm 12mm 15mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, "PingFang SC", sans-serif;
+    font-size: 9.8pt; line-height: 1.38; color: var(--ink);
+  }
+  /* ---- header ---- */
+  header { border-bottom: 1.2pt solid var(--accent); padding-bottom: 4mm; margin-bottom: 5mm; }
+  h1 { font-size: 19pt; line-height: 1.1; margin: 0 0 1.5mm 0; letter-spacing: 0.2pt; }
+  .headline { font-size: 10.5pt; color: var(--muted); margin: 0 0 2mm 0; }
+  .contact { font-size: 9pt; color: var(--muted); margin: 0; }
+  .contact span + span::before { content: "  ·  "; color: var(--rule); }
+  /* ---- sections ---- */
+  section { margin-bottom: 4.5mm; }
+  h2 {
+    font-size: 10pt; text-transform: uppercase; letter-spacing: 1.2pt;
+    color: var(--accent); margin: 0 0 2.2mm 0; padding-bottom: 1mm;
+    border-bottom: 0.6pt solid var(--rule);
+  }
+  p { margin: 0 0 2mm 0; }
+  /* ---- entries (experience / education) ---- */
+  .entry { margin-bottom: 3mm; }
+  .entry:last-child { margin-bottom: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .role { font-weight: 700; }
+  .dates { color: var(--muted); font-size: 9pt; text-align: right; }
+  .org { color: var(--muted); margin: 0.4mm 0 1.2mm 0; }
+  ul { margin: 0; padding-left: 4.5mm; }
+  li { margin-bottom: 0.9mm; }
+  li::marker { color: var(--accent); }
+  /* ---- skills as pill tags (never skill bars) ---- */
+  .skillgroup { margin-bottom: 1.8mm; }
+  .skillgroup:last-child { margin-bottom: 0; }
+  .skilllabel { font-weight: 700; color: var(--muted); margin-right: 2mm; }
+  .pill {
+    display: inline-block; border: 0.6pt solid var(--accent); color: var(--ink);
+    border-radius: 7pt; padding: 0.3mm 2.4mm; margin: 0 1.2mm 1.2mm 0;
+    font-size: 8.8pt; line-height: 1.5; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>[YOUR_NAME]</h1>
+  <p class="headline">[TARGET_ROLE — e.g. Senior AI Engineer]</p>
+  <p class="contact">
+    <span>[YOUR_EMAIL]</span><span>[YOUR_PHONE]</span><span>[CITY, REGION]</span><span>[LINKEDIN_URL]</span>
+  </p>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <p>[SUMMARY — 2–3 sentences: years of experience, core stack, the domain you
+  deliver in, and one measurable outcome. Mirror keywords from the target posting.]</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <!-- One group per theme; every skill is a pill tag. No skill bars, no ratings. -->
+  <div class="skillgroup">
+    <span class="skilllabel">[GROUP_LABEL — e.g. AI / ML]</span>
+    <span class="pill">[SKILL_1]</span><span class="pill">[SKILL_2]</span><span class="pill">[SKILL_3]</span>
+  </div>
+  <div class="skillgroup">
+    <span class="skilllabel">[GROUP_LABEL — e.g. Engineering]</span>
+    <span class="pill">[SKILL_4]</span><span class="pill">[SKILL_5]</span><span class="pill">[SKILL_6]</span>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="row"><span class="role">[ROLE_1]</span><span class="dates">[START] – [END]</span></div>
+    <p class="org">[COMPANY_1] · [LOCATION_1]</p>
+    <ul>
+      <li>[ACHIEVEMENT_1 — verb + what you built/drove + quantified result]</li>
+      <li>[ACHIEVEMENT_2 — verb + scope (team, scale, users) + outcome]</li>
+      <li>[ACHIEVEMENT_3 — verb + technology named explicitly for ATS keyword match]</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="role">[ROLE_2]</span><span class="dates">[START] – [END]</span></div>
+    <p class="org">[COMPANY_2] · [LOCATION_2]</p>
+    <ul>
+      <li>[ACHIEVEMENT_4]</li>
+      <li>[ACHIEVEMENT_5]</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row"><span class="role">[DEGREE], [FIELD]</span><span class="dates">[YEAR]</span></div>
+    <p class="org">[INSTITUTION] · [LOCATION]</p>
+  </div>
+</section>
+
+<!-- Optional sections, uncomment only when they fit on one page and match the posting:
+<section>
+  <h2>Projects</h2>  …same .entry pattern…
+</section>
+<section>
+  <h2>Certifications &amp; Languages</h2>
+  <p>[CERT / LANGUAGE — e.g. AWS Certified ML Specialist · English (native) · Cantonese (native) · Mandarin (fluent)]</p>
+</section>
+-->
+
+</body>
+</html>

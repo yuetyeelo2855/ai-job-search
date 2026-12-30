@@ -4,6 +4,20 @@ framework_version: 1.4.14
 
 # CV Templates and Tailoring Guide
 
+<!-- BEGIN ACTIVE-TEMPLATE (managed by /add-template - do not edit by hand) -->
+> **Active template override: `hk-ats-cv`**
+>
+> A custom template is active. Where this block conflicts with the stock guidance below, this block wins. Structural advice below (tailoring, page-budget, cutting rules) still applies.
+>
+> - **Template skeleton:** `templates/cv/hk-ats-cv/template.html` — use this as the structural reference instead of the stock template
+> - **Manifest:** `templates/cv/hk-ats-cv/TEMPLATE.md` — read this for style rules and known pitfalls before drafting
+> - **Source extension:** `.html` (not `.tex`)
+> - **Compile command:** `rm -f <file>.pdf && cd <output dir> && DYLD_LIBRARY_PATH=/opt/homebrew/lib uv run --with weasyprint python -m weasyprint <file>.html <file>.pdf` (not the command named in the stock guidance below — `/apply`'s compile step must use this instead). Run it from the output directory (`cv/`). WeasyPrint writes nothing but the PDF; no `build/` folder. The bare `weasyprint` CLI entry fails on macOS — always use `python -m weasyprint`, and keep the `DYLD_LIBRARY_PATH` (Homebrew pango/glib are not in macOS's default search path).
+> - **Fonts:** system font stack — "Helvetica Neue", Helvetica, Arial, PingFang SC; must be installed on the machine (macOS ships all of them); no bundled font files
+> - **Page limit:** exactly 1 page
+> - **Output file:** `cv/main_<company>_<role>.html`; the template is self-contained (embedded CSS, no class/package/font files to copy)
+<!-- END ACTIVE-TEMPLATE -->
+
 <!-- SETUP: Profile statements and section ordering are personalized by running /setup -->
 
 ## Template: LaTeX moderncv (Banking Style)

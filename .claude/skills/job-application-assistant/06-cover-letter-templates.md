@@ -4,6 +4,20 @@ framework_version: 1.0.6
 
 # Cover Letter Templates and Tailoring Guide
 
+<!-- BEGIN ACTIVE-TEMPLATE (managed by /add-template - do not edit by hand) -->
+> **Active template override: `hk-ats-cover`**
+>
+> A custom template is active. Where this block conflicts with the stock guidance below, this block wins. Structural advice below (tailoring, page-budget, cutting rules) still applies.
+>
+> - **Template skeleton:** `templates/cover_letters/hk-ats-cover/template.html` — use this as the structural reference instead of the stock template
+> - **Manifest:** `templates/cover_letters/hk-ats-cover/TEMPLATE.md` — read this for style rules and known pitfalls before drafting
+> - **Source extension:** `.html` (not `.tex`)
+> - **Compile command:** `rm -f <file>.pdf && cd <output dir> && DYLD_LIBRARY_PATH=/opt/homebrew/lib uv run --with weasyprint python -m weasyprint <file>.html <file>.pdf` (not the command named in the stock guidance below — `/apply`'s compile step must use this instead). Run it from the output directory (`cover_letters/`). WeasyPrint writes nothing but the PDF; no `build/` folder. The bare `weasyprint` CLI entry fails on macOS — always use `python -m weasyprint`, and keep the `DYLD_LIBRARY_PATH` (Homebrew pango/glib are not in macOS's default search path).
+> - **Fonts:** system font stack — "Helvetica Neue", Helvetica, Arial, PingFang SC; must be installed on the machine (macOS ships all of them); no bundled font files
+> - **Page limit:** exactly 1 page
+> - **Output file:** `cover_letters/cover_<company>_<role>.html`; the template is self-contained (embedded CSS, no class/package/font files to copy)
+<!-- END ACTIVE-TEMPLATE -->
+
 ## Template: Custom cover.cls (XeLaTeX)
 
 Cover letters use a custom LaTeX document class (`cover.cls`) with Lato/Raleway fonts.
