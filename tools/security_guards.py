@@ -99,6 +99,8 @@ ALLOWED_PERMISSIONS = {
     "Bash(python3 tools/verify_pdf.py:*)",
     "Bash(python tools/verify_layout.py:*)",
     "Bash(python3 tools/verify_layout.py:*)",
+    # HK adaptation: LinkedIn portal registered per /add-portal (live-tested).
+    "Bash(bun run .agents/skills/linkedin-search/cli/src/cli.ts:*)",
     # No bare Bash(pdftotext:*): it writes its output to any path it is given,
     # and tools/verify_pdf.py already wraps it with that path confined.
     # The browser-header retry in 09-web-research.md. fetch_page.py is GET-only
