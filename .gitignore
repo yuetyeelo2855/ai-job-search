@@ -35,6 +35,7 @@ linkedin_Profile.pdf
 # fetching service; the .env holding it must never be committed.
 .env
 .env.*
+.mcp.json
 
 # Personal photos and signatures
 *.jpg
@@ -120,3 +121,7 @@ company_research/*.json
 
 # Brainstorm mockups (superpowers visual companion) - never ship
 .superpowers/
+
+# Local code navigation / knowledge graph indexes
+.codegraph/
+.ua/
